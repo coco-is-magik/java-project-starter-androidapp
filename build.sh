@@ -1,5 +1,10 @@
 #!/bin/bash
 
+if [[ ${1:-} == android ]]; then
+    shift
+    exec bash "$(dirname -- "$0")/android/build-android.sh" "$@"
+fi
+
 # Variables
 SRC_DIR="src/main/java"
 RESOURCES_DIR="src/main/resources"

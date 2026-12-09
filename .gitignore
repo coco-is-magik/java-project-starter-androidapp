@@ -132,3 +132,11 @@ generated/
 *.txt
 token
 extracted_jars/
+
+# Android packaging and local signing material
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+!/android/vendor/*.jar
